@@ -30,8 +30,6 @@ site.home.nav_features: What's in it
 site.home.nav_install: Install
 site.home.nav_help: Help
 site.home.title: Managemint
-site.home.lead: A task planner for PhD work: a dissertation chapter, a paper or two, teaching, and the small things that come out of every meeting.
-site.home.lead_2: It works on a laptop, an iPhone and Android. You run your own copy on a free Cloudflare account, so your tasks are stored with you and nobody else can see them.
 site.home.button_install: How to install it
 site.home.button_features: See what's in it
 site.home.test_note: This is a test version, so some things will break. If something does, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a>.
@@ -86,6 +84,9 @@ site.home.install_title: Installing it
 site.home.install_intro: You set it up once on a laptop. It takes about 20 minutes, mostly making accounts, and there's no coding or terminal. After that you add your phone.
 site.home.cost_title: What it costs
 site.home.cost: Cloudflare and GitHub are free for one person's use. The AI part runs on your own Anthropic account, which charges by use: you add $5 of credit to start, and normal use costs well under a dollar a month.
+site.home.asis_title: Before you rely on it
+site.home.asis_1: Managemint is a personal project, shared as is under the MIT licence, with no warranty and no support team. An update can have bugs, so keep anything you can't afford to lose somewhere else too.
+site.home.asis_2: When the AI reads something (a capture, a new project chat, or your tasks through a connected assistant app), that text goes to the AI company. Leave out anything you aren't allowed to share, like student records or IRB data.
 
 site.home.step_accounts_title: Make three accounts
 site.home.step_accounts_github: <b>GitHub</b>: sign up at <a href="https://github.com/signup">github.com</a>. Your copy of Managemint's code lives here. You'll only come back to it to update.
@@ -177,8 +178,7 @@ site.privacy.page_title: Privacy · Managemint
 site.privacy.nav_features: What's in it
 site.privacy.nav_install: Install
 site.privacy.title: Privacy
-site.privacy.updated: Last updated November 26, 2026.
-site.privacy.intro: Managemint is a small test project by Nico, shared with friends. There is no company and no central server. Each person runs their own copy in their own accounts, so <strong>Nico can't see your tasks, your calendar or your AI key</strong>.
+site.privacy.updated: Last updated December 2, 2026.
 site.privacy.storage_title: Where your data is stored
 site.privacy.storage: Your tasks, projects, notes and settings are stored in a database in <strong>your own Cloudflare account</strong>, created when you deploy. The phone app keeps a copy on your phone so it works offline. The web app keeps a sign-in key in your browser. You can delete everything by deleting the Worker and its database in your Cloudflare dashboard.
 site.privacy.services_title: Services your server uses
@@ -187,18 +187,20 @@ site.privacy.services_anthropic: <strong>Anthropic</strong> (the AI) receives th
 site.privacy.services_calendar: <strong>Your calendar app</strong>, if you subscribe to your calendar link. Apple Calendar, Google Calendar or Outlook downloads your dated tasks (titles, notes, dates and project names) from your server through a private link. Anyone who has that link can read those tasks, so keep it to yourself; you can replace it with a new one on your setup page at any time.
 site.privacy.services_google: <strong>Google Calendar direct sync</strong>, only on servers that have it set up. Managemint asks only for permission to manage calendars it creates itself. It creates one calendar called "Managemint" and can't see or change your other calendars or your email. You can disconnect on your setup page or in your <a href="https://myaccount.google.com/permissions">Google account settings</a>.
 site.privacy.services_assistant: <strong>Your AI assistant app</strong>, only if you connect one on your setup page. It can read your projects and tasks (titles, notes, dates and checklists) and add, change and delete tasks and checklist items, and the assistant's company processes what it reads under its own privacy policy. You can remove its access on your setup page at any time.
+site.privacy.sensitive: Since task text can reach these companies, don't put student records, IRB-protected data or anything else you aren't allowed to share in your tasks.
 site.privacy.services_github: <strong>GitHub</strong>: your server checks the public Managemint repository for new versions. That request contains no personal data.
 site.privacy.voice_title: Voice input
 site.privacy.voice: When you speak a task, your phone or browser turns the speech into text with its own speech recognition (Google on Android, Apple in Safari, Google in Chrome). Managemint only receives the text.
 site.privacy.google_app_title: The Google sign-in app
-site.privacy.google_app: The calendar link needs no sign-in. Google Calendar direct sync connections go through a Google app registered by Nico. The sign-in returns to a page on this website, which forwards you straight back to your own server. That page stores nothing. Your calendar token is saved only on your server. Google shows Nico the number of people who have connected, not who they are or what is in their calendars.
+site.privacy.google_app: The calendar link needs no sign-in. Google Calendar direct sync connections go through a Google app registered for this project. The sign-in returns to a page on this website, which forwards you straight back to your own server. That page stores nothing. Your calendar token is saved only on your server. Google shows the app's owner the number of people who have connected, not who they are or what is in their calendars.
 site.privacy.website_title: This website
 site.privacy.website: This site is hosted on GitHub Pages. It has no analytics, no cookies and no third-party scripts or fonts. If you type your server's address into "Open your server", it is saved only in your browser. GitHub may keep standard server logs (such as IP addresses) under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its privacy statement</a>.
 site.privacy.feedback_title: Feedback
 site.privacy.feedback: Bug reports and suggestions are GitHub issues, which are public. Don't include task contents or anything private in them.
+site.privacy.asis_title: No warranty
+site.privacy.asis: Managemint is a personal project, shared as is under the <a href="https://github.com/{{REPO}}/blob/main/LICENSE">MIT licence</a>, with no warranty of any kind.
 site.privacy.questions_title: Questions
-site.privacy.questions: Ask Nico, or <a href="https://github.com/{{REPO}}/issues/new">open an issue</a>.
-site.privacy.footer_made_by: Made by Nico, a PhD student in political science.
+site.privacy.questions: <a href="https://github.com/{{REPO}}/issues/new">Open an issue</a> on GitHub.
 site.privacy.footer_links: <a href="./">Home</a> · <a href="https://github.com/{{REPO}}">Source code</a> (MIT licence)
 
 ## oauth

@@ -24,9 +24,7 @@
 
 <main class="wrap prose">
   <h1>Privacy</h1>
-  <p class="small">Last updated November 26, 2026.</p>
-
-  <p>Managemint is a small test project by Nico, shared with friends. There is no company and no central server. Each person runs their own copy in their own accounts, so <strong>Nico can't see your tasks, your calendar or your AI key</strong>.</p>
+  <p class="small">Last updated December 2, 2026.</p>
 
   <h2>Where your data is stored</h2>
   <p>Your tasks, projects, notes and settings are stored in a database in <strong>your own Cloudflare account</strong>, created when you deploy. The phone app keeps a copy on your phone so it works offline. The web app keeps a sign-in key in your browser. You can delete everything by deleting the Worker and its database in your Cloudflare dashboard.</p>
@@ -40,12 +38,13 @@
     <li><strong>Your AI assistant app</strong>, only if you connect one on your setup page. It can read your projects and tasks (titles, notes, dates and checklists) and add, change and delete tasks and checklist items, and the assistant's company processes what it reads under its own privacy policy. You can remove its access on your setup page at any time.</li>
     <li><strong>GitHub</strong>: your server checks the public Managemint repository for new versions. That request contains no personal data.</li>
   </ul>
+  <p>Since task text can reach these companies, don't put student records, IRB-protected data or anything else you aren't allowed to share in your tasks.</p>
 
   <h2>Voice input</h2>
   <p>When you speak a task, your phone or browser turns the speech into text with its own speech recognition (Google on Android, Apple in Safari, Google in Chrome). Managemint only receives the text.</p>
 
   <h2>The Google sign-in app</h2>
-  <p>The calendar link needs no sign-in. Google Calendar direct sync connections go through a Google app registered by Nico. The sign-in returns to a page on this website, which forwards you straight back to your own server. That page stores nothing. Your calendar token is saved only on your server. Google shows Nico the number of people who have connected, not who they are or what is in their calendars.</p>
+  <p>The calendar link needs no sign-in. Google Calendar direct sync connections go through a Google app registered for this project. The sign-in returns to a page on this website, which forwards you straight back to your own server. That page stores nothing. Your calendar token is saved only on your server. Google shows the app's owner the number of people who have connected, not who they are or what is in their calendars.</p>
 
   <h2>This website</h2>
   <p>This site is hosted on GitHub Pages. It has no analytics, no cookies and no third-party scripts or fonts. If you type your server's address into "Open your server", it is saved only in your browser. GitHub may keep standard server logs (such as IP addresses) under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its privacy statement</a>.</p>
@@ -53,13 +52,15 @@
   <h2>Feedback</h2>
   <p>Bug reports and suggestions are GitHub issues, which are public. Don't include task contents or anything private in them.</p>
 
+  <h2>No warranty</h2>
+  <p>Managemint is a personal project, shared as is under the <a href="https://github.com/nicocardenasmiller/managemint-app/blob/main/LICENSE">MIT licence</a>, with no warranty of any kind.</p>
+
   <h2>Questions</h2>
-  <p>Ask Nico, or <a href="https://github.com/nicocardenasmiller/managemint-app/issues/new">open an issue</a>.</p>
+  <p><a href="https://github.com/nicocardenasmiller/managemint-app/issues/new">Open an issue</a> on GitHub.</p>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Made by Nico, a PhD student in political science.</p>
     <p><a href="./">Home</a> · <a href="https://github.com/nicocardenasmiller/managemint-app">Source code</a> (MIT licence)</p>
   </div>
 </footer>
