@@ -1,7 +1,6 @@
 Inter: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
-Newsreader: Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
 
-Both fonts are licensed under the SIL Open Font License, Version 1.1:
+Inter is licensed under the SIL Open Font License, Version 1.1:
 
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------

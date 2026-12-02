@@ -25,103 +25,149 @@
 
 ## home
 site.home.page_title: Managemint
-site.home.description: A task and project planner for PhD work. Say tasks out loud, see every project on one timeline, and keep your data in your own account.
-site.home.nav_why: Why
-site.home.nav_start: Get started
-site.home.nav_app: Get the app
-site.home.badge: Early test version, shared with friends
-site.home.title: A task and project planner for PhD work
-site.home.lead: Say a task out loud when it comes up and it lands in the right project with the right date. See all your projects on one timeline, and get anything with a date in Apple Calendar, Google Calendar or Outlook.
-site.home.button_start: Get started
-site.home.button_app: Get the app
-site.home.example_label: Example of the timeline view, with made-up projects
-site.home.example_all_projects: All projects
-site.home.example_months: <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span>
-site.home.example_project_1: Dissertation ch. 2
-site.home.example_row_data: Data
-site.home.example_task_1: ✓ Clean survey data
-site.home.example_task_2: Run main models
-site.home.example_row_writing: Writing
-site.home.example_task_3: Draft results section
-site.home.example_milestone_1: To advisor
-site.home.example_project_2: APSA proposal
-site.home.example_row_tasks: Tasks
-site.home.example_task_4: Write abstract
-site.home.example_milestone_2: Deadline
-site.home.example_project_3: Teaching
-site.home.example_row_section: Section
-site.home.example_task_5: Grade midterms
-site.home.example_task_6: Final review
-site.home.example_caption: The timeline on a laptop, with made-up projects.
-site.home.why_title: Why it helps with a PhD
-site.home.why_intro: PhD work is a few big projects with loose deadlines, plus a steady stream of small tasks that show up in meetings, emails and hallways. Managemint is built for that mix.
-site.home.why_capture_title: Capture tasks quickly
-site.home.why_capture: Leaving an advisor meeting, say "send Maria the revised lit review by Friday, and the APSA deadline is January 15." You get two tasks, each with its date and in the right project.
-site.home.why_dates_title: Due dates and deadlines
-site.home.why_dates: When you plan to do something and the last day it can be done are kept separate, because a lot of academic work happens in the gap between them.
-site.home.why_timeline_title: One timeline
-site.home.why_timeline: Chapters, papers under review, teaching and the job market on one screen. Drag things when they move.
-site.home.why_templates_title: Templates for common projects
-site.home.why_templates: A dissertation chapter, a conference submission or quals prep starts with the usual steps, dated back from the deadline.
-site.home.why_calendar_title: On your calendar
-site.home.why_calendar: Anything with a date shows up in a separate "Managemint" calendar in Apple Calendar, Google Calendar or Outlook, which you can hide whenever you like. No Google sign-in needed.
-site.home.why_data_title: Your data stays yours
-site.home.why_data: It runs in your own free Cloudflare account. Nobody else, including me, can see your tasks. No ads, no tracking.
-site.home.start_title: Get started
-site.home.start_intro: Each person runs their own copy of Managemint in their own free accounts. Setting it up takes about 15 to 20 minutes on a laptop, mostly creating accounts. You don't need to write any code or use a terminal.
-site.home.step1_title: Create three accounts
-site.home.step1_github: A free <a href="https://github.com/signup">GitHub</a> account. Your copy of Managemint lives here.
-site.home.step1_cloudflare: A free <a href="https://dash.cloudflare.com/sign-up">Cloudflare</a> account. Your server runs here.
-site.home.step1_ai: An AI key. For now this is an Anthropic API key from <a href="https://console.anthropic.com">console.anthropic.com</a>: add $5 of credit, create a key, and set a monthly spending limit under Settings → Limits. Typical use costs well under $1 a month.
-site.home.step2_title: Deploy your server
-site.home.step2_intro: Click the button and sign in to Cloudflare and GitHub when asked. Cloudflare copies Managemint into your GitHub, creates your server and database, and asks for two values:
-site.home.step2_table_value: Value
-site.home.step2_table_what: What to enter
-site.home.step2_setup_password: A password you make up (8 or more characters). You'll use it on your setup page.
-site.home.step2_ai_key: Your AI key from step 1.
-site.home.step2_button: Deploy to Cloudflare
-site.home.step2_after: When it finishes, Cloudflare shows your server's address. It ends in <code>.workers.dev</code>, for example <code>managemint.yourname.workers.dev</code>. Keep it somewhere handy.
-site.home.step3_title: Open your setup page
-site.home.step3_intro: Go to your server's address followed by <code>/setup</code> and enter your setup password. From there you can:
-site.home.step3_check_key: Check that your AI key works.
-site.home.step3_calendar: Add your calendar. Tap <em>Subscribe in Apple Calendar</em>, <em>Add to Google Calendar</em>, or copy the link into Outlook. Your dated tasks then appear in a calendar called "Managemint". It's a private link that only goes one way, and Google Calendar can take up to a day to show changes.
-site.home.step3_pair: Pair your phone (see below).
-site.home.step3_laptop: Open Managemint on your laptop.
-site.home.app_title: Get the app
-site.home.app_intro: Set up your server first. Then install the app on your phone and pair it with a code from your setup page.
-site.home.server_title: Open your server
-site.home.server_intro: Enter your server's address to open your web app or setup page. This browser remembers it; nothing is sent anywhere.
+site.home.description: A task planner for PhD work that I made for myself and share with friends. Each person runs their own free copy.
+site.home.nav_features: What's in it
+site.home.nav_install: Install
+site.home.nav_help: Help
+site.home.title: Managemint
+site.home.lead: I'm a PhD student, and I made Managemint to keep track of my own work: a dissertation chapter, a paper or two, teaching, and the small things that come out of every meeting. I'm sharing it with a few friends to see if it's useful to anyone else.
+site.home.lead_2: It works on a laptop, an iPhone and Android. You run your own copy on a free Cloudflare account, so your tasks are stored with you and I can't see them.
+site.home.button_install: How to install it
+site.home.button_features: See what's in it
+site.home.test_note: This is a test version. Some things will break. When they do, please tell me.
+site.home.hero_alt: The Managemint timeline on a laptop, showing five projects with their tasks laid out over November to January
+site.home.hero_caption: The timeline on a laptop. The projects in all of these pictures are made up.
+
+site.home.features_title: What's in it
+
+site.home.capture_title: Adding tasks
+site.home.capture_1: Type or say what you need to do, the way you'd say it to a friend. The AI splits it into separate tasks, puts each one in the right project and works out the dates. Nothing is saved until you've looked over the cards and pressed Save.
+site.home.capture_2: It keeps two kinds of date apart. The due date is when you plan to do something. The deadline (the flag) is the last day it can be done, and it's only set when you say "deadline", "has to be done by" or "must".
+site.home.capture_alt: Quick add on a laptop: the typed sentence has become two task cards, one due Friday in Dissertation ch. 2 and one with a January 15 deadline in APSA paper
+site.home.capture_caption: "Send Maria the revised lit review by Friday, and the APSA deadline is January 15" becomes two tasks.
+
+site.home.today_title: Today
+site.home.today_1: The phone opens on Today. Overdue things come first, then what's due today, then anything you've started and not finished. Started tasks stay in that last group until you tick them off, so a three-week task doesn't vanish from view after its first day.
+site.home.today_2: On a laptop you also get the timeline at the top of this page, a board and a list. Drag a bar on the timeline to move a task, or drag its ends to change the dates.
+site.home.today_alt: The Today screen on a phone, headed Wednesday, with sections for overdue, today and ongoing tasks
+
+site.home.project_title: Starting a project
+site.home.project_1: A new project starts with a short chat. The assistant asks a few questions (when's the deadline, what's done already), then drafts the steps with dates worked back from the deadline. Ask it to change things, like "move everything a week later", or edit the draft yourself. Nothing is created until you say so.
+site.home.project_2: There are ten templates for common PhD projects: a dissertation chapter, a prospectus, quals, a conference submission, a paper, an R&R, a grant or fellowship, a semester of teaching, the job market and an MA thesis. You can save any of your own projects as a template too.
+site.home.project_alt: The new project chat: the assistant asked about the defense date, and below is a draft Prospectus project with six dated steps and a Create button
+
+site.home.checklist_title: Checklists, and math
+site.home.checklist_1: A task can have a checklist for the smaller steps. Paste a list and each line becomes an item.
+site.home.checklist_2: Titles, notes and checklists can include math written in LaTeX, like <code>$\beta_1$</code>. Prices such as "$5 and $10" are left alone.
+site.home.checklist_alt: A checklist on a phone with two of five items ticked; one item reads "Check β₁ sign against wave 1" with the beta shown as math
+
+site.home.dailies_title: Dailies
+site.home.dailies_1: Dailies are for habits like writing, reading or running. Each one is either on set weekdays or a number of times a week.
+site.home.dailies_2: The streaks are forgiving on purpose. Days off don't count against you, one missed day a week counts as a rest day, and you can pause a daily while you're away. Tap one to see the last 12 weeks and fill in days you forgot to tick.
+site.home.dailies_alt: The Dailies tab on a phone: four habits, two done today, each with a streak count
+site.home.dailies_history_alt: Twelve weeks of history for "Write 300 words": a 21-day streak, best 27, done on 84 percent of days
+
+site.home.calendar_title: Your calendar
+site.home.calendar_1: Anything with a date can appear in Apple Calendar, Google Calendar or Outlook, in a separate calendar called Managemint that you can hide whenever you like. You subscribe once with a private link, and no Google sign-in is needed.
+site.home.calendar_2: It only goes one way. Change tasks in Managemint, not in the calendar. Apple Calendar picks up changes within about 15 minutes; Google Calendar can take up to a day.
+
+site.home.assistant_title: An AI assistant, if you use one
+site.home.assistant_1: If you use an AI chat app that supports custom connectors (also called MCP), you can let it read and change your tasks. You can ask it "what's due this week?", or paste an email from your advisor and ask for it as tasks.
+site.home.assistant_2: It can't change or delete projects. Anything it deletes can be restored for 30 days, and you can cut off its access on your setup page.
+
+site.home.missing_title: What it doesn't do yet
+site.home.missing_reminders: No reminders or notifications.
+site.home.missing_iphone: No App Store app. On an iPhone you add the web version to your Home Screen. It works well, but voice input there is unreliable, so you'll mostly type.
+site.home.missing_calendar: The calendar is one-way, as above.
+site.home.missing_sharing: It's for one person. You can't share a project with someone else.
+site.home.missing_updates: Updates aren't automatic. It takes a click on GitHub (see <a href="#updating">Updating</a>).
+
+site.home.install_title: Installing it
+site.home.install_intro: You set it up once on a laptop. It takes about 20 minutes, mostly making accounts, and there's no coding or terminal. After that you add your phone.
+site.home.cost_title: What it costs
+site.home.cost: Cloudflare and GitHub are free for one person's use. The AI part runs on your own Anthropic account, which charges by use: you add $5 of credit to start, and normal use costs well under a dollar a month.
+
+site.home.step_accounts_title: Make three accounts
+site.home.step_accounts_github: <b>GitHub</b>: sign up at <a href="https://github.com/signup">github.com</a>. Your copy of Managemint's code lives here. You'll only come back to it to update.
+site.home.step_accounts_cloudflare: <b>Cloudflare</b>: sign up at <a href="https://dash.cloudflare.com/sign-up">dash.cloudflare.com</a>. This runs your server and stores your tasks. The free plan is enough.
+site.home.step_accounts_ai: <b>Anthropic</b>, for the AI key: sign in at <a href="https://console.anthropic.com">console.anthropic.com</a>, then
+site.home.step_ai_credit: under <em>Billing</em>, add $5 of credit;
+site.home.step_ai_limit: under <em>Settings → Limits</em>, set a monthly spending limit (say $5), so a mistake can never cost more than that;
+site.home.step_ai_key: under <em>API keys</em>, create a key and copy it somewhere safe. It starts with <code>sk-ant-</code>, and you'll paste it in the next step.
+
+site.home.step_deploy_title: Deploy your server
+site.home.step_deploy_1: Press the button below and sign in to Cloudflare. Connect your GitHub account when it asks.
+site.home.step_deploy_2: Cloudflare suggests names for your project and its database. The suggestions are fine. If it offers to make the GitHub repository private, leave that on.
+site.home.step_deploy_3: It asks for two values:
+site.home.step_deploy_table_name: Name
+site.home.step_deploy_table_what: What to enter
+site.home.step_deploy_password: A password you make up, 8 characters or more. It unlocks your setup page.
+site.home.step_deploy_key: The Anthropic key from step 1.
+site.home.step_deploy_button: Deploy to Cloudflare
+site.home.step_deploy_4: Start the deploy. It takes a few minutes. When it's done, Cloudflare shows your server's address, something like <code>managemint.yourname.workers.dev</code>. Save it here so this page can link you to it:
+
 site.home.server_label: Your server's address
 site.home.server_save: Save
-site.home.server_open_app: Open the web app
+site.home.server_note: Kept in this browser only.
+site.home.server_open_app: Open the app
 site.home.server_open_setup: Open the setup page
+
+site.home.step_setup_title: Open your setup page
+site.home.step_setup_1: Go to your server's address with <code>/setup</code> at the end (or use the button above) and enter your setup password.
+site.home.step_setup_2: Under <em>1 · AI assistant</em>, press <em>Check my key</em>. It should say <em>working</em>. If it says there's no key, see <a href="#help">Help</a>.
+
+site.home.step_calendar_title: Add your calendar
+site.home.step_calendar_intro: This is on the setup page too, under <em>2 · Calendar</em>.
+site.home.step_calendar_apple: <b>Apple Calendar</b>: on a Mac or iPhone, press <em>Subscribe in Apple Calendar</em>. On an iPhone you can also point the camera at the QR code.
+site.home.step_calendar_google: <b>Google Calendar</b>: press <em>Add to Google Calendar</em> on a computer. The Google Calendar phone app can't add it, but once added it shows up on your phone as well.
+site.home.step_calendar_outlook: <b>Outlook</b>: press <em>Copy link</em>, then in Outlook choose <em>Add calendar → Subscribe from web</em> and paste it.
+site.home.step_calendar_private: Anyone with the link can see your dated tasks, so keep it to yourself. If it gets out, <em>Make a new link</em> replaces it.
+site.home.step_calendar_alt: The Calendar section of the setup page, with Subscribe in Apple Calendar, Add to Google Calendar and Copy link buttons and a QR code
+
+site.home.step_devices_title: Add your phone and laptop
+site.home.step_devices_intro: Each phone or computer signs in with its own one-time pairing code. Make one on the setup page under <em>3 · Your phone and other devices</em> by pressing <em>Pair a device</em>. A code looks like <code>KP7Z-9RNP</code> and works once, for 10 minutes.
+site.home.step_devices_alt: The pairing section of the setup page showing a QR code and the code 8R9S-9PDX, which expires in 10 minutes
 site.home.tabs_label: Device
-site.home.tab_android: Android
 site.home.tab_iphone: iPhone
+site.home.tab_android: Android
 site.home.tab_laptop: Laptop
+site.home.iphone_1: Open Safari and go to your server's address with <code>/app/</code> at the end.
+site.home.iphone_2: Tap the Share button, then <em>Add to Home Screen</em>, then <em>Add</em>.
+site.home.iphone_3: Open Managemint from the Home Screen (not from Safari) and enter a pairing code.
+site.home.iphone_note: Sign in from the Home Screen icon. The iPhone keeps the Home Screen app and Safari separate, so signing in inside Safari doesn't carry over.
 site.home.android_download: Download for Android
-site.home.android_step1: Open the downloaded file. If Android asks, allow your browser to install apps, then tap <em>Install</em>. Android shows this warning for any app that doesn't come from the Play Store.
-site.home.android_step2: Open Managemint and tap <em>Scan pairing code</em>.
-site.home.android_step3: On your laptop's setup page, choose <em>Pair a device</em> and scan the QR code it shows.
-site.home.android_releases: Older versions and release notes are on the <a href="https://github.com/{{REPO}}/releases">releases page</a>. When there's a new version, the app tells you in Settings. Download it from here and install it over the old one; your tasks stay.
-site.home.iphone_intro: On iPhone, Managemint is a web app that your own server provides. You add it to your Home Screen and it opens like any other app.
-site.home.iphone_step1: In Safari, open your server's address followed by <code>/app/</code>. If you saved your address above, tap <em>Open the web app</em>.
-site.home.iphone_step2: Tap the Share button, then <em>Add to Home Screen</em>.
-site.home.iphone_step3: Open Managemint from your Home Screen and enter a pairing code from your laptop's setup page (<em>Pair a device</em>).
-site.home.iphone_voice: Voice capture can be unreliable in Home Screen web apps on iPhone; typing a task works fine. A proper iPhone app may come later.
-site.home.laptop_intro: The laptop version, with the timeline, is also provided by your own server.
-site.home.laptop_step1: On your setup page, choose <em>Open Managemint</em>. It's already signed in on that browser.
-site.home.laptop_step2: To get it in its own window, install it. In Chrome or Edge, use <em>Install Managemint</em> in the address bar or menu. In Safari on a Mac, use <em>File → Add to Dock</em>.
-site.home.assistant_title: Optional: connect an AI assistant
-site.home.assistant_intro: If you use an AI assistant app that supports custom connectors (also called MCP), you can let it manage your tasks for you. For example: "what's due this week?", "turn this email from my advisor into tasks", "move everything on the thesis back a week" or "break my literature review task into a checklist".
-site.home.assistant_step1: On your setup page, under <em>AI assistant</em>, copy the connector address. It's your server's address followed by <code>/mcp</code>.
-site.home.assistant_step2: In your assistant app, add a custom connector (usually under <em>Settings → Connectors</em>) and paste the address. Leave any client ID or secret fields empty.
-site.home.assistant_step3: A Managemint page opens. Check that it names your assistant app, enter your setup password and choose <em>Allow</em>.
-site.home.assistant_step4: Ask the assistant about your tasks. What it adds or changes shows up on your phone, laptop and calendar.
-site.home.assistant_limits: The assistant can find, read, add, change and delete your tasks and their checklists. It can't change or delete projects. Tasks it deletes can be brought back for 30 days by asking it, and it can delete at most 30 a day. You can remove its access at any time on your setup page.
-site.home.updates_title: Updates and feedback
-site.home.updates: Your copy doesn't update by itself. When there's a new version, the app says so. Open your copy of Managemint on GitHub, go to <em>Actions → Update Managemint → Run workflow</em>; Cloudflare then updates your server within a few minutes. On Android, also download the new app from this page.
-site.home.feedback: If something breaks or is missing, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a> or tell Nico directly. Issues are public, so leave out anything private.
+site.home.android_1: Download the app with the button above and open the file.
+site.home.android_2: If Android asks, allow your browser to install apps, then tap <em>Install</em>. It asks because the app isn't from the Play Store. If Play Protect warns about an unknown app, choose to install anyway.
+site.home.android_3: Open Managemint and tap <em>Scan pairing code</em>, then point the phone at the QR code on your laptop's setup page.
+site.home.android_note: Older versions and what changed in each are on the <a href="https://github.com/{{REPO}}/releases">releases page</a>. To update, download the new version here and install it over the old one. Your tasks stay.
+site.home.laptop_1: On the setup page, press <em>Open Managemint</em> under <em>4 · Use it</em>. That browser is already signed in.
+site.home.laptop_2: To give it its own window and Dock icon: in Chrome or Edge, use <em>Install</em> in the address bar or menu; in Safari on a Mac, use <em>File → Add to Dock</em>.
+site.home.laptop_3: For a second computer, open your server's address with <code>/app/</code> at the end and enter a pairing code.
+
+site.home.step_assistant_title: Connect an AI assistant (optional)
+site.home.step_assistant_1: On the setup page, under <em>5 · AI assistant</em>, copy the connector address. It's your server's address with <code>/mcp</code> at the end.
+site.home.step_assistant_2: In your assistant app, add a custom connector (usually under <em>Settings → Connectors</em>) and paste the address. Leave any client ID or secret fields empty.
+site.home.step_assistant_3: A Managemint page opens. Check that it names your assistant app, enter your setup password and press <em>Allow</em>.
+
+site.home.updating_title: Updating
+site.home.updating_intro: Your copy doesn't update itself. When there's a new version, the setup page says <em>update available</em>. Then:
+site.home.updating_1: Open your copy of Managemint on GitHub (it's in your repositories).
+site.home.updating_2: Go to the <em>Actions</em> tab. If GitHub asks, press <em>I understand my workflows, go ahead and enable them</em>.
+site.home.updating_3: Choose <em>Update Managemint</em>, then <em>Run workflow</em>.
+site.home.updating_4: Wait a few minutes while Cloudflare redeploys your server. Your tasks and settings are kept.
+site.home.updating_android: On Android, also download the new app from this page.
+
+site.home.help_title: Help
+site.home.help_key_q: The setup page says there's no AI key.
+site.home.help_key_a: In Cloudflare, open <em>Workers & Pages</em>, then your server, then <em>Settings → Variables and Secrets</em>. Add <code>ANTHROPIC_API_KEY</code> as a secret with your key, and press <em>Check my key</em> again.
+site.home.help_password_q: I forgot my setup password.
+site.home.help_password_a: Change <code>SETUP_PASSWORD</code> in the same place in Cloudflare. Your devices stay signed in.
+site.home.help_code_q: The pairing code doesn't work.
+site.home.help_code_a: Codes last 10 minutes and work once. Press <em>Pair a device</em> again for a new one.
+site.home.help_calendar_q: My calendar doesn't show a change.
+site.home.help_calendar_a: Calendar apps fetch the link on their own schedule. Apple Calendar takes up to about 15 minutes; Google Calendar can take a day. There's no way to hurry Google, unfortunately.
+site.home.help_other: For anything else, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a> or message me. Issues are public, so leave out anything private.
+
 site.home.footer_made_by: Made by Nico, a PhD student in political science.
 site.home.footer_links: <a href="privacy.html">Privacy</a> · <a href="https://github.com/{{REPO}}">Source code</a> (MIT licence) · <a href="https://github.com/{{REPO}}/releases">Releases</a>
 site.home.server_error: That doesn't look like a server address. It usually ends in .workers.dev.
@@ -129,8 +175,8 @@ site.home.server_saved: Saved.
 
 ## privacy
 site.privacy.page_title: Privacy · Managemint
-site.privacy.nav_start: Get started
-site.privacy.nav_app: Get the app
+site.privacy.nav_features: What's in it
+site.privacy.nav_install: Install
 site.privacy.title: Privacy
 site.privacy.updated: Last updated November 26, 2026.
 site.privacy.intro: Managemint is a small test project by Nico, shared with friends. There is no company and no central server. Each person runs their own copy in their own accounts, so <strong>Nico can't see your tasks, your calendar or your AI key</strong>.
