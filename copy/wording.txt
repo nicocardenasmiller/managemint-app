@@ -25,16 +25,16 @@
 
 ## home
 site.home.page_title: Managemint
-site.home.description: A task planner for PhD work that I made for myself and share with friends. Each person runs their own free copy.
+site.home.description: A task planner for PhD work. Each person runs their own free copy on a laptop, iPhone or Android.
 site.home.nav_features: What's in it
 site.home.nav_install: Install
 site.home.nav_help: Help
 site.home.title: Managemint
-site.home.lead: I'm a PhD student, and I made Managemint to keep track of my own work: a dissertation chapter, a paper or two, teaching, and the small things that come out of every meeting. I'm sharing it with a few friends to see if it's useful to anyone else.
-site.home.lead_2: It works on a laptop, an iPhone and Android. You run your own copy on a free Cloudflare account, so your tasks are stored with you and I can't see them.
+site.home.lead: A task planner for PhD work: a dissertation chapter, a paper or two, teaching, and the small things that come out of every meeting.
+site.home.lead_2: It works on a laptop, an iPhone and Android. You run your own copy on a free Cloudflare account, so your tasks are stored with you and nobody else can see them.
 site.home.button_install: How to install it
 site.home.button_features: See what's in it
-site.home.test_note: This is a test version. Some things will break. When they do, please tell me.
+site.home.test_note: This is a test version, so some things will break. If something does, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a>.
 site.home.hero_alt: The Managemint timeline on a laptop, showing five projects with their tasks laid out over November to January
 site.home.hero_caption: The timeline on a laptop. The projects in all of these pictures are made up.
 
@@ -166,9 +166,8 @@ site.home.help_code_q: The pairing code doesn't work.
 site.home.help_code_a: Codes last 10 minutes and work once. Press <em>Pair a device</em> again for a new one.
 site.home.help_calendar_q: My calendar doesn't show a change.
 site.home.help_calendar_a: Calendar apps fetch the link on their own schedule. Apple Calendar takes up to about 15 minutes; Google Calendar can take a day. There's no way to hurry Google, unfortunately.
-site.home.help_other: For anything else, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a> or message me. Issues are public, so leave out anything private.
+site.home.help_other: For anything else, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a>. Issues are public, so leave out anything private.
 
-site.home.footer_made_by: Made by Nico, a PhD student in political science.
 site.home.footer_links: <a href="privacy.html">Privacy</a> · <a href="https://github.com/{{REPO}}">Source code</a> (MIT licence) · <a href="https://github.com/{{REPO}}/releases">Releases</a>
 site.home.server_error: That doesn't look like a server address. It usually ends in .workers.dev.
 site.home.server_saved: Saved.
