@@ -30,8 +30,6 @@ site.home.nav_features: What's in it
 site.home.nav_install: Install
 site.home.nav_help: Help
 site.home.title: Managemint
-site.home.lead: A task planner for PhD work: a dissertation chapter, a paper or two, teaching, and the small things that come out of every meeting.
-site.home.lead_2: It works on a laptop, an iPhone and Android. You run your own copy on a free Cloudflare account, so your tasks are stored with you and nobody else can see them.
 site.home.button_install: How to install it
 site.home.button_features: See what's in it
 site.home.test_note: This is a test version, so some things will break. If something does, <a href="https://github.com/{{REPO}}/issues/new">open an issue on GitHub</a>.
@@ -181,7 +179,6 @@ site.privacy.nav_features: What's in it
 site.privacy.nav_install: Install
 site.privacy.title: Privacy
 site.privacy.updated: Last updated December 2, 2026.
-site.privacy.intro: Managemint is a small personal project. There is no company and no central server. Each person runs their own copy in their own accounts, so <strong>your tasks, your calendar and your AI key stay in accounts you own</strong>. The services those accounts use are listed below.
 site.privacy.storage_title: Where your data is stored
 site.privacy.storage: Your tasks, projects, notes and settings are stored in a database in <strong>your own Cloudflare account</strong>, created when you deploy. The phone app keeps a copy on your phone so it works offline. The web app keeps a sign-in key in your browser. You can delete everything by deleting the Worker and its database in your Cloudflare dashboard.
 site.privacy.services_title: Services your server uses

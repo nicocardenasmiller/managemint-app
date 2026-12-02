@@ -52,8 +52,6 @@ figcaption { font-size: .85rem; color: var(--text-3); margin-top: .75rem; line-h
 
 /* Intro */
 .intro { padding: 3.5rem 0 3rem; }
-.intro .lead { font-size: 1.15rem; color: var(--text-2); margin: 1.1rem 0 0; }
-.intro h1 + .lead { margin-top: 1.25rem; }
 .test-note { font-size: .9rem; color: var(--text-3); margin: 1.25rem 0 0; }
 .hero { margin-top: 2.75rem; }
 .hero .shot { width: 100%; }
